@@ -27,7 +27,7 @@ the platform-independent modules.
 Portable C controller using a finite-state machine, HAL callbacks, sensor
 filtering, latched fault handling, simulation, unit tests, and GitHub Actions.
 
-### [ESP32 HomeKit Bridge](https://github.com/fanguoc2len/DoAn2-HomeKit)
+### [ESP32 HomeKit Bridge](https://github.com/fanguoc2len/esp32-homekit-bridge)
 
 Modular ESP-IDF application with Apple HomeKit services, Wi-Fi provisioning,
 GPIO and NeoPixel drivers, multiple build profiles, secret scanning, and CI.
